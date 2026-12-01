@@ -1,0 +1,18 @@
+#include <stdio.h>
+
+int main() {
+    int a, b;
+    
+    // Read the two numbers
+    scanf("%d %d", &a, &b);
+    
+    // Swap without a third variable using arithmetic
+    a = a + b;
+    b = a - b;
+    a = a - b;
+    
+    // Print in the required output format
+    printf("After swap: %d %d\n", a, b);
+    
+    return 0;
+}
