@@ -1,0 +1,20 @@
+#include <stdio.h>
+
+int main(void) {
+    long total_seconds;
+
+    printf("Enter time in seconds: ");
+    if (scanf("%ld", &total_seconds) != 1 || total_seconds < 0) {
+        printf("Please enter a non-negative whole number.\n");
+        return 1;
+    }
+
+    long hours   = total_seconds / 3600;
+    long minutes = (total_seconds % 3600) / 60;
+    long seconds = total_seconds % 60;
+
+    printf("%ld hours, %ld minutes, %ld seconds\n", hours, minutes, seconds);
+    printf("Formatted: %02ld:%02ld:%02ld\n", hours, minutes, seconds);
+
+    return 0;
+}
